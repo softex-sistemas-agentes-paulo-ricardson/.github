@@ -21,7 +21,7 @@ Olá! Sou o Paulo Ricardson. Esta organização reúne os projetos da minha form
 | Projeto | Descrição | Situação |
 |---|---|---|
 | [P0 · Primeiro Fluxo com LLM](https://github.com/softex-sistemas-agentes-paulo-ricardson/p0-primeiro-fluxo-llm) | Reescreve mensagens informais em tom formal usando um LLM por API REST | ✅ Concluído · [vídeo](https://youtu.be/62Cnnr2ViT8) |
-| [P1 · Análise de Viabilidade](https://github.com/softex-sistemas-agentes-paulo-ricardson/p1-analise-viabilidade-caso-real) | Análise de viabilidade de um caso real | 🚧 Em andamento |
+| [P1 · Análise de Viabilidade](https://github.com/softex-sistemas-agentes-paulo-ricardson/p1-analise-viabilidade-caso-real) | Análise de viabilidade de um caso real | 🚧 Não iniciado |
 
 ## 🛠️ Como trabalho
 
